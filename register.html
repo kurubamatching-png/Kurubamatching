@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | Kuruba Matching</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fffaf3;color:#382522}
+header{background:#651b2a;color:white;padding:20px;text-align:center}
+header h2{color:#f5d68c;margin:0}
+header a{color:white;text-decoration:none}
+.container{max-width:650px;margin:25px auto;padding:20px}
+h1{text-align:center;color:#721f31}
+.intro{text-align:center;line-height:1.6}
+form{background:white;padding:22px;border-radius:13px;box-shadow:0 3px 15px #0001}
+label{display:block;margin-top:15px;font-weight:bold;color:#651b2a}
+input,select,textarea{width:100%;padding:13px;margin-top:7px;border:1px solid #d9c9c3;border-radius:7px;font-size:16px;background:white}
+button{width:100%;padding:15px;margin-top:22px;background:#e8c77e;color:#451521;border:0;border-radius:8px;font-size:17px;font-weight:bold}
+.note{background:#fff3d9;padding:13px;border-radius:8px;font-size:13px;line-height:1.6;margin-top:18px}
+#message{display:none;background:#e6f5e9;color:#205a32;padding:15px;border-radius:8px;margin-top:15px;line-height:1.6}
+footer{text-align:center;padding:25px;color:#765e57}
+</style>
+</head>
+<body>
+<header>
+<h2>♥ Kuruba Matching</h2>
+<p><a href="index.html">← Back to Home</a></p>
+</header>
+
+<div class="container">
+<h1>Create Your Profile</h1>
+<p class="intro">Join the Hindu Kuruba matrimonial community and begin your journey towards finding a life partner.</p>
+
+<form id="registrationForm">
+<label>Full Name *</label>
+<input type="text" required placeholder="Enter full name">
+
+<label>Profile Created By *</label>
+<select required>
+<option value="">Select</option>
+<option>Self</option>
+<option>Parent</option>
+<option>Sibling</option>
+<option>Relative</option>
+</select>
+
+<label>Gender *</label>
+<select required>
+<option value="">Select gender</option>
+<option>Bride</option>
+<option>Groom</option>
+</select>
+
+<label>Date of Birth *</label>
+<input type="date" required>
+
+<label>Mobile Number *</label>
+<input type="tel" required pattern="[0-9]{10}" maxlength="10" placeholder="10 digit mobile number">
+
+<label>Email Address</label>
+<input type="email" placeholder="Email address">
+
+<label>District *</label>
+<select required>
+<option value="">Select district</option>
+<option>Bengaluru Urban</option>
+<option>Bengaluru Rural</option>
+<option>Mysuru</option>
+<option>Mandya</option>
+<option>Hassan</option>
+<option>Tumakuru</option>
+<option>Shivamogga</option>
+<option>Chikkamagaluru</option>
+<option>Chitradurga</option>
+<option>Davangere</option>
+<option>Ballari</option>
+<option>Vijayanagara</option>
+<option>Other</option>
+</select>
+
+<label>Education</label>
+<input type="text" placeholder="Enter education">
+
+<label>Occupation</label>
+<input type="text" placeholder="Enter occupation">
+
+<label>Marital Status *</label>
+<select required>
+<option value="">Select</option>
+<option>Never Married</option>
+<option>Divorced</option>
+<option>Widowed</option>
+</select>
+
+<label>Family Details</label>
+<textarea rows="3" placeholder="Tell us about your family"></textarea>
+
+<label>About Yourself</label>
+<textarea rows="4" placeholder="Write a short introduction"></textarea>
+
+<label>Profile Photo (optional)</label>
+<input type="file" accept="image/*">
+
+<div class="note">
+<strong>Privacy notice:</strong> This is a demonstration registration form. Information and photos are not uploaded or saved to a database. Do not enter real personal details yet. A secure registration system and mobile OTP verification will be added later.
+</div>
+
+<label>
+<input type="checkbox" required style="width:auto">
+I agree to the terms and privacy policy.
+</label>
+
+<button type="submit">Submit Registration</button>
+<div id="message">Demo form completed! Your information has not been saved. Real registration will be enabled after database and OTP integration.</div>
+</form>
+</div>
+
+<footer>© 2026 Kuruba Matching | Kannada & English</footer>
+
+<script>
+document.getElementById("registrationForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").style.display="block";
+});
+</script>
+</body>
+</html>
+
