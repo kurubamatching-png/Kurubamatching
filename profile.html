@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Profile | Kuruba Matching</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fffaf3;color:#382522;font-family:Arial,sans-serif}
+header{background:#651b2a;color:white;text-align:center;padding:20px}
+header h2{color:#f5d68c;margin:0}
+header a{color:white;text-decoration:none}
+main{max-width:700px;margin:25px auto;padding:15px}
+h1,h2{color:#721f31}
+h1{text-align:center}
+.card{background:white;padding:20px;border-radius:13px;margin:18px 0;box-shadow:0 3px 15px #0001}
+.photo{text-align:center}
+.avatar{font-size:75px;background:#f7ebdf;border-radius:50%;width:125px;height:125px;margin:auto;display:grid;place-items:center}
+label{display:block;margin-top:14px;font-weight:bold;color:#651b2a}
+input,select,textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #d9c9c3;border-radius:7px;font-size:16px}
+button{background:#e8c77e;color:#451521;padding:14px;border:0;border-radius:8px;font-weight:bold;width:100%;margin-top:20px;font-size:16px}
+.note{background:#fff3d9;padding:13px;border-radius:8px;font-size:13px;line-height:1.6}
+#message{display:none;background:#e6f5e9;padding:14px;border-radius:8px;margin-top:15px}
+footer{text-align:center;padding:25px;background:#451521;color:white}
+</style>
+</head>
+<body>
+<header>
+<h2>♥ Kuruba Matching</h2>
+<p><a href="index.html">Home</a> | <a href="register.html">Registration</a></p>
+</header>
+
+<main>
+<h1>My Matrimony Profile</h1>
+<p style="text-align:center">Create your profile and introduce yourself to potential matches.</p>
+
+<form id="profileForm">
+
+<div class="card photo">
+<div class="avatar">👤</div>
+<h2>Profile Photo</h2>
+<label>Choose photo (demo only)</label>
+<input type="file" accept="image/*">
+<p class="note">Photo upload and admin approval will be connected later. Your photo is not uploaded or saved.</p>
+</div>
+
+<div class="card">
+<h2>Personal Details</h2>
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Date of Birth</label>
+<input type="date" required>
+
+<label>Gender</label>
+<select required>
+<option value="">Select</option>
+<option>Bride</option>
+<option>Groom</option>
+</select>
+
+<label>Height</label>
+<input type="text" placeholder="Example: 5 ft 5 in">
+
+<label>Marital Status</label>
+<select>
+<option>Never Married</option>
+<option>Divorced</option>
+<option>Widowed</option>
+</select>
+
+<label>District</label>
+<input type="text" placeholder="Your district">
+</div>
+
+<div class="card">
+<h2>Education & Career</h2>
+<label>Education</label>
+<input type="text" placeholder="Your qualification">
+
+<label>Occupation</label>
+<input type="text" placeholder="Your occupation">
+
+<label>Annual Income (optional)</label>
+<select>
+<option>Prefer not to say</option>
+<option>Below ₹3 lakh</option>
+<option>₹3–5 lakh</option>
+<option>₹5–10 lakh</option>
+<option>Above ₹10 lakh</option>
+</select>
+</div>
+
+<div class="card">
+<h2>Family Information</h2>
+<label>Father's Occupation</label>
+<input type="text">
+
+<label>Mother's Occupation</label>
+<input type="text">
+
+<label>Brothers and Sisters</label>
+<input type="text" placeholder="Number of siblings">
+
+<label>About Your Family</label>
+<textarea rows="3" placeholder="Write about your family"></textarea>
+</div>
+
+<div class="card">
+<h2>Partner Preferences</h2>
+<label>Preferred Age Range</label>
+<input type="text" placeholder="Example: 24–30">
+
+<label>Preferred Education</label>
+<input type="text" placeholder="Any preferred qualification">
+
+<label>Preferred Location</label>
+<input type="text" placeholder="Preferred district or state">
+
+<label>Additional Expectations</label>
+<textarea rows="3" placeholder="Describe your preferences"></textarea>
+</div>
+
+<div class="note">
+<strong>Privacy and security:</strong> This is a demonstration profile editor. Information is not stored or uploaded. A secure member account, database, profile privacy settings and admin approval will be added before real use.
+</div>
+
+<label>
+<input type="checkbox" required style="width:auto">
+I confirm that the information is accurate.
+</label>
+
+<button type="submit">Save Profile (Demo)</button>
+<div id="message">Demo completed! Your information has not been saved to a database.</div>
+</form>
+</main>
+
+<footer>
+♥ Kuruba Matching<br>
+Connecting Hearts and Families
+</footer>
+
+<script>
+document.getElementById("profileForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").style.display="block";
+});
+</script>
+</body>
+</html>
